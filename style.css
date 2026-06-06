@@ -1,0 +1,31 @@
+.name{
+    font-family: cursive;
+    font-weight: 10;
+    color: red;
+
+    text-shadow: 3px 3px orange;
+
+}
+body{
+    background-color: purple;
+    color: white;
+}
+#hi{
+    font-style: italic;
+}
+
+.hi1{
+    color:orange;
+    text-decoration: underline;
+}
+
+.hello{
+    color:orange;
+}
+.hello1{
+    text-decoration: line-through;
+}
+.new{
+    transform: rotate(45deg);
+    color:orange;
+}
